@@ -1,0 +1,31 @@
+name: OpenClawMenuBar
+options:
+  bundleIdPrefix: com.openclaw
+  deploymentTarget:
+    macOS: "12.0"
+  xcodeVersion: "15.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "12.0"
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+
+targets:
+  OpenClawMenuBar:
+    type: application
+    platform: macOS
+    sources:
+      - OpenClawMenuBar
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.openclaw.menubar
+        INFOPLIST_FILE: OpenClawMenuBar/Resources/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+        COMBINE_HIDPI_IMAGES: YES
+    entitlements:
+      path: OpenClawMenuBar/Resources/OpenClawMenuBar.entitlements
+      properties:
+        com.apple.security.app-sandbox: false

@@ -1,0 +1,340 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06965617B06D85D808D1BF34 /* ConfigPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED9370F088BE0C594D8309C5 /* ConfigPopoverView.swift */; };
+		521ECF5B9C7EAD8D956D8B55 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A90087F324533BF75753255E /* AppDelegate.swift */; };
+		6DD5401E8C392EA4272E39E9 /* ConfigModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F78D74C41B650D2F699947DA /* ConfigModels.swift */; };
+		70A1AFF2F0D0527DB2AC7DB3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 99765ED32E2163E7E824C831 /* Assets.xcassets */; };
+		77B14376974246543F6D2FC1 /* OpenClawMenuBarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A83EB38D14973586666C75D /* OpenClawMenuBarApp.swift */; };
+		DF8CF0024325A8257492C24A /* ConfigReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 476B14424216EB9A189A0CD5 /* ConfigReader.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0C7F00292D613AEA9C4B288B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		444BDB389F1D1AE45A3EE5E2 /* OpenClawMenuBar.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OpenClawMenuBar.entitlements; sourceTree = "<group>"; };
+		476B14424216EB9A189A0CD5 /* ConfigReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigReader.swift; sourceTree = "<group>"; };
+		7A83EB38D14973586666C75D /* OpenClawMenuBarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenClawMenuBarApp.swift; sourceTree = "<group>"; };
+		99765ED32E2163E7E824C831 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A65F69ED25DBA462BA899A11 /* OpenClawMenuBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenClawMenuBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A90087F324533BF75753255E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		ED9370F088BE0C594D8309C5 /* ConfigPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigPopoverView.swift; sourceTree = "<group>"; };
+		F78D74C41B650D2F699947DA /* ConfigModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigModels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0470D212F39AAFCA555A7767 /* OpenClawMenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				A90087F324533BF75753255E /* AppDelegate.swift */,
+				476B14424216EB9A189A0CD5 /* ConfigReader.swift */,
+				7A83EB38D14973586666C75D /* OpenClawMenuBarApp.swift */,
+				CD80020444BBAC18AD9F56B4 /* Models */,
+				FB24B6F29B2D835E15FA7EBC /* Resources */,
+				20B6A5706C999904569BB895 /* Views */,
+			);
+			path = OpenClawMenuBar;
+			sourceTree = "<group>";
+		};
+		20B6A5706C999904569BB895 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				ED9370F088BE0C594D8309C5 /* ConfigPopoverView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		31A950033454F605B7917A0C = {
+			isa = PBXGroup;
+			children = (
+				0470D212F39AAFCA555A7767 /* OpenClawMenuBar */,
+				3268AF74855762C5DBDF3D3C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3268AF74855762C5DBDF3D3C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A65F69ED25DBA462BA899A11 /* OpenClawMenuBar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CD80020444BBAC18AD9F56B4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F78D74C41B650D2F699947DA /* ConfigModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FB24B6F29B2D835E15FA7EBC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				99765ED32E2163E7E824C831 /* Assets.xcassets */,
+				0C7F00292D613AEA9C4B288B /* Info.plist */,
+				444BDB389F1D1AE45A3EE5E2 /* OpenClawMenuBar.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE3A20D619A0852CF7F86F46 /* OpenClawMenuBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 737BC355E15D08DB26C45D39 /* Build configuration list for PBXNativeTarget "OpenClawMenuBar" */;
+			buildPhases = (
+				06381030EB1158F7021D401E /* Sources */,
+				2EAAACFC2AFD00B2EEB35FFF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenClawMenuBar;
+			packageProductDependencies = (
+			);
+			productName = OpenClawMenuBar;
+			productReference = A65F69ED25DBA462BA899A11 /* OpenClawMenuBar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3C400744E0334A5E3965658F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					EE3A20D619A0852CF7F86F46 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 9333B91272AD562698656001 /* Build configuration list for PBXProject "OpenClawMenuBar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 31A950033454F605B7917A0C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3268AF74855762C5DBDF3D3C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE3A20D619A0852CF7F86F46 /* OpenClawMenuBar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2EAAACFC2AFD00B2EEB35FFF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				70A1AFF2F0D0527DB2AC7DB3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		06381030EB1158F7021D401E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				521ECF5B9C7EAD8D956D8B55 /* AppDelegate.swift in Sources */,
+				6DD5401E8C392EA4272E39E9 /* ConfigModels.swift in Sources */,
+				06965617B06D85D808D1BF34 /* ConfigPopoverView.swift in Sources */,
+				DF8CF0024325A8257492C24A /* ConfigReader.swift in Sources */,
+				77B14376974246543F6D2FC1 /* OpenClawMenuBarApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		02C877B010E9FA1917AA7E2C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = OpenClawMenuBar/Resources/OpenClawMenuBar.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = OpenClawMenuBar/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.openclaw.menubar;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		09A3AC4FBED00BB2ED38D07D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = OpenClawMenuBar/Resources/OpenClawMenuBar.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = OpenClawMenuBar/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.openclaw.menubar;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		1B6A5318EE520BA5D06290FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		C256A016DD56EE27F115A6D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		737BC355E15D08DB26C45D39 /* Build configuration list for PBXNativeTarget "OpenClawMenuBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09A3AC4FBED00BB2ED38D07D /* Debug */,
+				02C877B010E9FA1917AA7E2C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9333B91272AD562698656001 /* Build configuration list for PBXProject "OpenClawMenuBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C256A016DD56EE27F115A6D2 /* Debug */,
+				1B6A5318EE520BA5D06290FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3C400744E0334A5E3965658F /* Project object */;
+}
